@@ -13,7 +13,20 @@
 [![Bilingual](https://img.shields.io/badge/Language-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-2563EB?style=for-the-badge)](#)
 [![Author Website](https://img.shields.io/badge/Website-duongbirken.deta.vn-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duongbirken.deta.vn)
 
-[**🇬🇧 English**](#-english) • [**📸 Screenshots (EN)**](#-ui-screenshots-english-edition) • [**📥 Download `.exe`**](#-download-official-installer-latest-v182) • [**🇻🇳 Tiếng Việt**](#-tiếng-việt) • [**📸 Ảnh Giao Diện (VI)**](#-ảnh-chụp-giao-diện-bản-tiếng-việt) • [**👨‍💻 Author & Contact**](#-author--contact--tác-giả--liên-hệ)
+[**🇬🇧 English**](#-english) • [**🎬 Promo Video**](#-official-product-commercial--video-quảng-cáo-giới-thiệu) • [**📸 Screenshots (EN)**](#-ui-screenshots-english-edition) • [**📥 Download `.exe`**](#-download-official-installer-latest-v182) • [**🇻🇳 Tiếng Việt**](#-tiếng-việt) • [**📸 Ảnh Giao Diện (VI)**](#-ảnh-chụp-giao-diện-bản-tiếng-việt) • [**👨‍💻 Author & Contact**](#-author--contact--tác-giả--liên-hệ)
+
+</div>
+
+---
+
+## 🎬 Official Product Commercial / Video Quảng Cáo Giới Thiệu
+
+<div align="center">
+
+[![OmniChat Official Product Commercial](./docs/media/omnichat_promo_preview.gif)](./docs/media/omnichat_promo_ad.mp4)
+
+🎥 **[▶️ Click to Watch Full HD 1080p Commercial with Voiceover & Music (`omnichat_promo_ad.mp4` — 43s)](./docs/media/omnichat_promo_ad.mp4)**  
+*(Nhấn vào ảnh động hoặc đường dẫn trên để mở Video Quảng Cáo Full HD 1080p có thuyết minh tiếng Việt & nhạc nền)*
 
 </div>
 
