@@ -11,7 +11,7 @@
 [![Windows Installer](https://img.shields.io/badge/Windows%2010%2F11%20(x64)-78.9%20MB%20.exe-0078D6?style=for-the-badge&logo=windows)](https://github.com/duongbirken2510/OmniChat/releases/download/v1.8.2/OmniChat_V1.8.2_Setup.exe)
 [![Electron + Vue 3](https://img.shields.io/badge/Electron%2033-Vue%203%20%2B%20TypeScript-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://electronjs.org/)
 [![Bilingual](https://img.shields.io/badge/Language-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-2563EB?style=for-the-badge)](#)
-[![Author Website](https://img.shields.io/badge/Website-duongbirken.deta.vn-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duongbirken.deta.vn)
+[![Official Landing Page](https://img.shields.io/badge/Download%20Page-duongbirken.deta.vn%2Fomnichat-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duongbirken.deta.vn/omnichat)
 
 [**🇬🇧 English**](#-english) • [**🎬 Promo Video**](#-official-product-commercial--video-quảng-cáo-giới-thiệu) • [**📸 Screenshots (EN)**](#-ui-screenshots-english-edition) • [**📥 Download `.exe`**](#-download-official-installer-latest-v182) • [**🇻🇳 Tiếng Việt**](#-tiếng-việt) • [**📸 Ảnh Giao Diện (VI)**](#-ảnh-chụp-giao-diện-bản-tiếng-việt) • [**👨‍💻 Author & Contact**](#-author--contact--tác-giả--liên-hệ)
 
